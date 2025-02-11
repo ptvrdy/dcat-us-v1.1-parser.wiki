@@ -1,4 +1,4 @@
-# Running DCAT-US Parser
+# Running Instructions DCAT‐US Parser
 
 To run this program, navigate to the folder where you saved a copy of the GitHub repository. In the following steps, we will use command prompt to run this program.
 
