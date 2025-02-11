@@ -3,10 +3,10 @@
 Read the documentation on the right navigation sidebar to understand the program, how to set it up for your local instance, and how to optimally use the program.
 
 ## Introduction to Creating Bulk DCAT-US Files and Using the Quick Distribution Program
-Use this method if you have many DCAT-US files to create OR if your dataset has 10+ files and you don't want to manually write the distribution section. This program is also useful for when you are remediating a whole series, such as the Air Carrier Traffic Statistics, and you already have workroom metadata completed.
+Use this program if you have many DCAT-US files to create OR if your dataset has 10+ files and you don't want to manually write the distribution section. This program is also useful for when you are remediating a whole series and you already have workroom metadata completed.
 
-### What is this Method For?
-This method works for any DCAT-US file for any institution. If this program were to be adopted by other agencies. minimal changes to bureau code and program would need to be made.
+### What is this Program For?
+This program works for any DCAT-US file for any institution. If this program were to be adopted by other agencies. minimal changes to bureau code and program would need to be made.
 
 ## Program Overview
 Creating a DCAT-US file can create a lot of work for the data curator. Because the information is translated from the workroom record, if a spreadsheet of the metadata already exists, this would be an easier method. Additionally, if many DCAT-US files need to be made, this would be an easy way to make those files, especially if that share information such as collection, series, publisher, etc. Lastly, the quick distribution sub program is a simplified version of the DCAT-US Parser that only runs the distribution function. This is useful if you receive a UTC dataset with 27,000 files, as I did in January 2025. 
