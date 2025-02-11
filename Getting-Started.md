@@ -1,4 +1,4 @@
-## GitHub Project and Creating your Local Instance
+# GitHub Project and Creating your Local Instance
 
 Link to GitHub: [https://github.com/ptvrdy/dcat-us-v1.1-parser](https://github.com/ptvrdy/dcat-us-v1.1-parser)
 
@@ -6,7 +6,7 @@ The GitHub repository contains all my code and an instructional README on how to
 
 ![Download zip](https://github.com/user-attachments/assets/21d2466d-11f3-4b0d-a551-8172aebf5800)
 
-## File Contents
+# File Contents
 
 <table class="table table-bordered" style="border: 1px solid rgb(221, 221, 221);">
 	<thead>
