@@ -1,4 +1,4 @@
-# GitHub Project and Creating your Local Instance
+## GitHub Project and Creating your Local Instance
 
 Link to GitHub: [https://github.com/ptvrdy/dcat-us-v1.1-parser](https://github.com/ptvrdy/dcat-us-v1.1-parser)
 
