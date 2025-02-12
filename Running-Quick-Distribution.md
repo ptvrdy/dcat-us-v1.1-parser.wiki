@@ -49,4 +49,4 @@ After selecting yes, that the contents in distribution are valid, the program th
 Then copy and paste your distribution field into your preprepared DCAT-US file. You have now successfully mapped the distribution for your dataset. Be sure to validate the DCAT-US file to the DCAT-US schema to ensure compliance. If you are unsure whether you DCAT-US file is valid, please follow the instructions below on how to validate your DCAT-US file. 
 
 ***
-
+<img src="https://github.com/user-attachments/assets/7bb1fbc3-8da3-4245-b21c-339b7cc8e882" alt="drawing" width="40"/> [Validating DCAT-US in VS Code.pdf](https://github.com/user-attachments/files/18756776/Validating.DCAT-US.in.VS.Code.pdf)
