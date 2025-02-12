@@ -62,6 +62,10 @@ The GitHub repository contains all my code and an instructional README on how to
 			<td class="ck_border" style="border: 1px solid rgb(221, 221, 221);"><span style="font-size:16px;">update_definitions.sh</span></td>
 			<td class="ck_border" style="border: 1px solid rgb(221, 221, 221);"><span style="font-size:16px;">This file runs scrape.py and creates a new, temporary file_definions.json file. If there have been any changes or additions to the&nbsp;<a href="https://transportation.libguides.com/researchdatamanagement/fileformatdictionary" target="_blank">File Formats Dictionary LibGuide</a>, it saves the new file as file_definitions.json, overwriting the original. Then it updates the GitHub repository with the new file_definitions.json file.</span></td>
 		</tr>
+		<tr>
+			<td class="ck_border" style="border: 1px solid rgb(221, 221, 221);"><span style="font-size:16px;">file_cleaup.py</span></td>
+			<td class="ck_border" style="border: 1px solid rgb(221, 221, 221);"><span style="font-size:16px;">This file cleans up filename.txt files that were created in command prompt using the command &quot;dir /s &gt; filenames.txt.&quot; These files contain directory information, folder information, and every file name and path of the dataset package.</span></td>
+		</tr>
 	</tbody>
 </table>
 
